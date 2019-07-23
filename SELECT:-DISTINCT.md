@@ -9,9 +9,9 @@ const query = myQueryBuilder
 
 ```javascript
 const query = myQueryBuilder
-    .SELECT({ $DISTINCT: { name: 'distinctName' } })
+    .SELECT({ $DISTINCT: { name: 'nameDISTINCT' } })
     .from('users')
     .get();
 
-// SELECT DISTINCT(`name`) AS `distinctName` FROM `users`
+// SELECT DISTINCT(`name`) AS `nameDISTINCT` FROM `users`
 ```
