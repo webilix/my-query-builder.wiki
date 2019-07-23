@@ -1,17 +1,17 @@
 ```javascript
 const query = myQueryBuilder
-    .SELECT({ $MAX: 'price' })
-    .from('users')
+    .SELECT({ $MAX: 'field' })
+    .from('table')
     .get();
 
-// SELECT MAX(`price`) FROM `users`
+// SELECT MAX(`field`) FROM `table`
 ```
 
 ```javascript
 const query = myQueryBuilder
-    .SELECT({ $MAX: { price: 'priceMAX' } })
-    .from('users')
+    .SELECT({ $MAX: { field: 'fieldMAX' } })
+    .from('table')
     .get();
 
-// SELECT MAX(`price`) AS `priceMAX` FROM `users`
+// SELECT MAX(`field`) AS `fieldMAX` FROM `table`
 ```
