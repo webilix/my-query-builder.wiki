@@ -1,17 +1,17 @@
 ```javascript
 const query = myQueryBuilder
-    .SELECT({ $ORD: 'char' })
-    .from('users')
+    .SELECT({ $ORD: 'field' })
+    .from('table')
     .get();
 
-// SELECT ORD(`char`) FROM `users`
+// SELECT ORD(`field`) FROM `table`
 ```
 
 ```javascript
 const query = myQueryBuilder
-    .SELECT({ $ORD: { char: 'charORD' } })
-    .from('users')
+    .SELECT({ $ORD: { field: 'fieldORD' } })
+    .from('table')
     .get();
 
-// SELECT ORD(`char`) AS `charORD` FROM `users`
+// SELECT ORD(`field`) AS `fieldORD` FROM `table`
 ```
