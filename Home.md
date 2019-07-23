@@ -2,7 +2,7 @@
 
 * [DISTINCT](https://github.com/webilix/my-query-builder/wiki/SELECT:-DISTINCT)
 * [SUM](https://github.com/webilix/my-query-builder/wiki/SELECT:-SUM)
-* AVG
+* [AVG](https://github.com/webilix/my-query-builder/wiki/SELECT:-AVG)
 * MAX
 * MIN
 * COUNT
