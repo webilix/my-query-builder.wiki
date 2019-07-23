@@ -1,17 +1,17 @@
 ```javascript
 const query = myQueryBuilder
-    .SELECT({ $MIN: 'price' })
-    .from('users')
+    .SELECT({ $MIN: 'field' })
+    .from('table')
     .get();
 
-// SELECT MIN(`price`) FROM `users`
+// SELECT MIN(`field`) FROM `table`
 ```
 
 ```javascript
 const query = myQueryBuilder
-    .SELECT({ $MIN: { price: 'priceMIN' } })
-    .from('users')
+    .SELECT({ $MIN: { field: 'fieldMIN' } })
+    .from('table')
     .get();
 
-// SELECT MIN(`price`) AS `priceMIN` FROM `users`
+// SELECT MIN(`field`) AS `fieldMIN` FROM `table`
 ```
