@@ -1,17 +1,17 @@
 ```javascript
 const query = myQueryBuilder
-    .SELECT({ $BIN: 'number' })
-    .from('users')
+    .SELECT({ $BIN: 'field' })
+    .from('table')
     .get();
 
-// SELECT BIN(`number`) FROM `users`
+// SELECT BIN(`field`) FROM `table`
 ```
 
 ```javascript
 const query = myQueryBuilder
-    .SELECT({ $BIN: { number: 'numberBIN' } })
-    .from('users')
+    .SELECT({ $BIN: { field: 'fieldBIN' } })
+    .from('table')
     .get();
 
-// SELECT BIN(`number`) AS `numberBIN` FROM `users`
+// SELECT BIN(`field`) AS `fieldBIN` FROM `table`
 ```
