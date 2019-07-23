@@ -1,17 +1,17 @@
 ```javascript
 const query = myQueryBuilder
-    .SELECT({ $UNHEX: 'number' })
-    .from('users')
+    .SELECT({ $UNHEX: 'field' })
+    .from('table')
     .get();
 
-// SELECT UNHEX(`number`) FROM `users`
+// SELECT UNHEX(`field`) FROM `table`
 ```
 
 ```javascript
 const query = myQueryBuilder
-    .SELECT({ $UNHEX: { number: 'numberUNHEX' } })
-    .from('users')
+    .SELECT({ $UNHEX: { field: 'fieldUNHEX' } })
+    .from('table')
     .get();
 
-// SELECT UNHEX(`number`) AS `numberUNHEX` FROM `users`
+// SELECT UNHEX(`field`) AS `fieldUNHEX` FROM `table`
 ```
