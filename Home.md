@@ -1,6 +1,6 @@
 ## SELECT functions
 
-* DISTINCT
+* [DISTINCT](https://github.com/webilix/my-query-builder/wiki/SELECT:-DISTINCT)
 * SUM
 * AVG
 * MAX
