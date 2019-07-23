@@ -1,3 +1,66 @@
-# Welcome to the my-query-builder wiki!
+## SELECT functions
 
-Complete usage help will be added soon!
+* DISTINCT
+* SUM
+* AVG
+* MAX
+* MIN
+* COUNT
+* ASCII
+* BIN
+* OCT
+* ORD
+* HEX
+* UNHEX
+* BIT_LENGTH
+* TO_BASE64
+* FROM_BASE64
+* DATE
+* TIME
+* YEAR
+* MONTH
+* MONTHNAME
+* WEEK
+* DAYOFYEAR
+* DAYOFMONTH
+* DAYOFWEEK
+* HOUR
+* MINUTE
+* SECOND
+* UNIX_TIMESTAMP
+* LENGTH
+* LCASE
+* LOWER
+* LTRIM
+* RTRIM
+* SPACE
+* TRIM
+* UCASE
+* UPPER
+* REVERSE
+* CONCAT
+* FORMAT
+* INSTR
+* LEFT
+* REPLACE
+* LPAD
+* RPAD
+* SUBSTR
+* SUBSTRING
+* DATE_FORMAT
+
+## WHERE / HAVING conditions
+
+* : (equal)
+* null (ISNULL)
+* NOT
+* NE (not equal)
+* BETWEEN
+* IN
+* LIKE
+* LLIKE (like at the end of string)
+* RLIKE (like at the beginning of string)
+* LT (less than)
+* LTE (less than or equal)
+* GT (greater than)
+* GTE (greater than or equal)
