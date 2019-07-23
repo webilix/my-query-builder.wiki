@@ -1,17 +1,17 @@
 ```javascript
 const query = myQueryBuilder
-    .SELECT({ $ASCII: 'char' })
-    .from('users')
+    .SELECT({ $ASCII: 'field' })
+    .from('table')
     .get();
 
-// SELECT ASCII(`char`) FROM `users`
+// SELECT ASCII(`field`) FROM `table`
 ```
 
 ```javascript
 const query = myQueryBuilder
-    .SELECT({ $ASCII: { char: 'charASCII' } })
-    .from('users')
+    .SELECT({ $ASCII: { field: 'fieldASCII' } })
+    .from('table')
     .get();
 
-// SELECT ASCII(`char`) AS `charASCII` FROM `users`
+// SELECT ASCII(`field`) AS `fieldASCII` FROM `table`
 ```
