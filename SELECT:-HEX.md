@@ -1,17 +1,17 @@
 ```javascript
 const query = myQueryBuilder
-    .SELECT({ $HEX: 'number' })
-    .from('users')
+    .SELECT({ $HEX: 'field' })
+    .from('table')
     .get();
 
-// SELECT HEX(`number`) FROM `users`
+// SELECT HEX(`field`) FROM `table`
 ```
 
 ```javascript
 const query = myQueryBuilder
-    .SELECT({ $HEX: { number: 'numberHEX' } })
-    .from('users')
+    .SELECT({ $HEX: { field: 'fieldHEX' } })
+    .from('table')
     .get();
 
-// SELECT HEX(`number`) AS `numberHEX` FROM `users`
+// SELECT HEX(`field`) AS `fieldHEX` FROM `table`
 ```
