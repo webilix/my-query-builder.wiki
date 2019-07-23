@@ -3,9 +3,9 @@
 * [DISTINCT](https://github.com/webilix/my-query-builder/wiki/SELECT:-DISTINCT)
 * [SUM](https://github.com/webilix/my-query-builder/wiki/SELECT:-SUM)
 * [AVG](https://github.com/webilix/my-query-builder/wiki/SELECT:-AVG)
-* MAX
-* MIN
-* COUNT
+* [MAX](https://github.com/webilix/my-query-builder/wiki/SELECT:-MAX)
+* [MIN](https://github.com/webilix/my-query-builder/wiki/SELECT:-MIN)
+* [COUNT](https://github.com/webilix/my-query-builder/wiki/SELECT:-COUNT)
 * ASCII
 * BIN
 * OCT
