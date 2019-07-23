@@ -1,7 +1,7 @@
 ## SELECT functions
 
 * [DISTINCT](https://github.com/webilix/my-query-builder/wiki/SELECT:-DISTINCT)
-* SUM
+* [SUM](https://github.com/webilix/my-query-builder/wiki/SELECT:-SUM)
 * AVG
 * MAX
 * MIN
