@@ -1,17 +1,17 @@
 ```javascript
 const query = myQueryBuilder
-    .SELECT({ $AVG: 'price' })
-    .from('users')
+    .SELECT({ $AVG: 'field' })
+    .from('table')
     .get();
 
-// SELECT AVG(`price`) FROM `users`
+// SELECT AVG(`field`) FROM `table`
 ```
 
 ```javascript
 const query = myQueryBuilder
-    .SELECT({ $AVG: { price: 'priceAVG' } })
-    .from('users')
+    .SELECT({ $AVG: { field: 'fieldAVG' } })
+    .from('table')
     .get();
 
-// SELECT AVG(`price`) AS `priceAVG` FROM `users`
+// SELECT AVG(`field`) AS `fieldAVG` FROM `table`
 ```
