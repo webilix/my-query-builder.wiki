@@ -1,17 +1,17 @@
 ```javascript
 const query = myQueryBuilder
-    .SELECT({ $SUM: 'price' })
-    .from('users')
+    .SELECT({ $SUM: 'field' })
+    .from('table')
     .get();
 
-// SELECT SUM(`price`) FROM `users`
+// SELECT SUM(`field`) FROM `table`
 ```
 
 ```javascript
 const query = myQueryBuilder
-    .SELECT({ $SUM: { price: 'priceSUM' } })
-    .from('users')
+    .SELECT({ $SUM: { field: 'fieldSUM' } })
+    .from('table')
     .get();
 
-// SELECT SUM(`price`) AS `priceSUM` FROM `users`
+// SELECT SUM(`field`) AS `fieldSUM` FROM `table`
 ```
