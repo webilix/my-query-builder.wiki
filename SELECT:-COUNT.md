@@ -1,26 +1,26 @@
 ```javascript
 const query = myQueryBuilder
-    .SELECT({ $COUNT: 'name' })
-    .from('users')
+    .SELECT({ $COUNT: 'field' })
+    .from('table')
     .get();
 
-// SELECT COUNT(`name`) FROM `users`
+// SELECT COUNT(`field`) FROM `table`
 ```
 
 ```javascript
 const query = myQueryBuilder
-    .SELECT({ $COUNT: { name: 'nameCOUNT' } })
-    .from('users')
+    .SELECT({ $COUNT: { field: 'fieldCOUNT' } })
+    .from('table')
     .get();
 
-// SELECT COUNT(`name`) AS `nameCOUNT` FROM `users`
+// SELECT COUNT(`field`) AS `fieldCOUNT` FROM `table`
 ```
 
 ```javascript
 const query = myQueryBuilder
     .SELECT({ $COUNT: { '*': 'COUNT' } })
-    .from('users')
+    .from('table')
     .get();
 
-// SELECT COUNT(*) AS `COUNT` FROM `users`
+// SELECT COUNT(*) AS `COUNT` FROM `table`
 ```
