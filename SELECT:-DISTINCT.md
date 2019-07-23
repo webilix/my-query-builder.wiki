@@ -1,17 +1,17 @@
 ```javascript
 const query = myQueryBuilder
-    .SELECT({ $DISTINCT: 'name' })
-    .from('users')
+    .SELECT({ $DISTINCT: 'field' })
+    .from('table')
     .get();
 
-// SELECT DISTINCT(`name`) FROM `users`
+// SELECT DISTINCT(`field`) FROM `table`
 ```
 
 ```javascript
 const query = myQueryBuilder
-    .SELECT({ $DISTINCT: { name: 'nameDISTINCT' } })
-    .from('users')
+    .SELECT({ $DISTINCT: { field: 'fieldDISTINCT' } })
+    .from('table')
     .get();
 
-// SELECT DISTINCT(`name`) AS `nameDISTINCT` FROM `users`
+// SELECT DISTINCT(`field`) AS `fieldDISTINCT` FROM `table`
 ```
