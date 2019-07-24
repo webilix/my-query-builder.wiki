@@ -38,16 +38,16 @@
 * [UCASE](https://github.com/webilix/my-query-builder/wiki/SELECT:-UCASE)
 * [UPPER](https://github.com/webilix/my-query-builder/wiki/SELECT:-UPPER)
 * [REVERSE](https://github.com/webilix/my-query-builder/wiki/SELECT:-REVERSE)
-* CONCAT
-* FORMAT
-* INSTR
-* LEFT
-* REPLACE
-* LPAD
-* RPAD
-* SUBSTR
-* SUBSTRING
-* DATE_FORMAT
+* [CONCAT](https://github.com/webilix/my-query-builder/wiki/SELECT:-CONCAT)
+* [FORMAT](https://github.com/webilix/my-query-builder/wiki/SELECT:-FORMAT)
+* [INSTR](https://github.com/webilix/my-query-builder/wiki/SELECT:-INSTR)
+* [LEFT](https://github.com/webilix/my-query-builder/wiki/SELECT:-LEFT)
+* [REPLACE](https://github.com/webilix/my-query-builder/wiki/SELECT:-REPLACE)
+* [LPAD](https://github.com/webilix/my-query-builder/wiki/SELECT:-LPAD)
+* [RPAD](https://github.com/webilix/my-query-builder/wiki/SELECT:-RPAD)
+* [SUBSTR](https://github.com/webilix/my-query-builder/wiki/SELECT:-SUBSTR)
+* [SUBSTRING](https://github.com/webilix/my-query-builder/wiki/SELECT:-SUBSTRING)
+* [DATE_FORMAT](https://github.com/webilix/my-query-builder/wiki/SELECT:-DATE_FORMAT)
 
 ## WHERE / HAVING conditions
 
