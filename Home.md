@@ -52,7 +52,6 @@
 ## WHERE / HAVING conditions
 
 * [:](https://github.com/webilix/my-query-builder/wiki/WHERE:-:) (equal)
-* [: NULL](https://github.com/webilix/my-query-builder/wiki/WHERE:-NULL) (ISNULL)
 * [NOT](https://github.com/webilix/my-query-builder/wiki/WHERE:-NOT)
 * [EQ](https://github.com/webilix/my-query-builder/wiki/WHERE:-EQ) (equal with value function)
 * [NE](https://github.com/webilix/my-query-builder/wiki/WHERE:-NE) (not equal)
