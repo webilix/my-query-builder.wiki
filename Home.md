@@ -51,16 +51,17 @@
 
 ## WHERE / HAVING conditions
 
-* : (equal)
-* null (ISNULL)
-* NOT
-* NE (not equal)
-* BETWEEN
-* IN
-* LIKE
-* LLIKE (like at the end of string)
-* RLIKE (like at the beginning of string)
-* LT (less than)
-* LTE (less than or equal)
-* GT (greater than)
-* GTE (greater than or equal)
+* [:](https://github.com/webilix/my-query-builder/wiki/WHERE:-:) (equal)
+* [: NULL](https://github.com/webilix/my-query-builder/wiki/WHERE:-NULL) (ISNULL)
+* [NOT](https://github.com/webilix/my-query-builder/wiki/WHERE:-NOT)
+* [EQ](https://github.com/webilix/my-query-builder/wiki/WHERE:-EQ) (equal with value function)
+* [NE](https://github.com/webilix/my-query-builder/wiki/WHERE:-NE) (not equal)
+* [BETWEEN](https://github.com/webilix/my-query-builder/wiki/WHERE:-BETWEEN)
+* [IN](https://github.com/webilix/my-query-builder/wiki/WHERE:-IN)
+* [LIKE](https://github.com/webilix/my-query-builder/wiki/WHERE:-LIKE)
+* [LLIKE](https://github.com/webilix/my-query-builder/wiki/WHERE:-LLIKE) (like at the end of string)
+* [RLIKE](https://github.com/webilix/my-query-builder/wiki/WHERE:-RLIKE) (like at the beginning of string)
+* [LT](https://github.com/webilix/my-query-builder/wiki/WHERE:-LT) (less than)
+* [LTE](https://github.com/webilix/my-query-builder/wiki/WHERE:-LTE) (less than or equal)
+* [GT](https://github.com/webilix/my-query-builder/wiki/WHERE:-GT) (greater than)
+* [GTE](https://github.com/webilix/my-query-builder/wiki/WHERE:-GTE) (greater than or equal)
