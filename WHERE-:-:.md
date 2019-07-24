@@ -35,5 +35,5 @@ const query = myQueryBuilder
     .where({ field: new Date() })
     .get();
 
-// SELECT * FROM `table` WHERE ((`field` = '2019-07-24 05:24:20'))
+// SELECT * FROM `table` WHERE ((`field` = '1979-06-03 01:23:45'))
 ```
