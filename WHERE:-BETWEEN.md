@@ -2,20 +2,20 @@
 const query = myQueryBuilder
     .SELECT()
     .from('table')
-    .where({ field: { $BETWEEN: [1, 10] } })
+    .where({ field: { $BETWEEN: ['a', 'z'] } })
     .get();
 
-// SELECT * FROM `table` WHERE ((`field` BETWEEN 1 AND 10))
+// SELECT * FROM `table` WHERE ((`field` BETWEEN 'a' AND 'z'))
 ```
 
 ```javascript
 const query = myQueryBuilder
     .SELECT()
     .from('table')
-    .where({ field: { $BETWEEN: ['a', 'z'] } })
+    .where({ field: { $BETWEEN: [1, 10] } })
     .get();
 
-// SELECT * FROM `table` WHERE ((`field` BETWEEN 'a' AND 'z'))
+// SELECT * FROM `table` WHERE ((`field` BETWEEN 1 AND 10))
 ```
 
 ```javascript
